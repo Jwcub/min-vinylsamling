@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Instrument+Serif:ital@0;1&display=swap');
+
+:root {
+  --color-ink: #1a1917;
+  --color-paper: #f4f1ea;
+  --color-dark-paper: #e8e2d5;
+  --color-muted: #6e6961;
+}
+
+body {
+  background-color: var(--color-paper);
+  font-family: 'DM Sans';
+}
+
+h1,
+h2,
+h3 {
+  font-family: 'Instrument serif';
+}
+
+.container {
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+.content-left-sidebar {
+  display: flex;
+  gap: 4rem;
+}
+
+.sidebar {
+  width: 30%;
+}
+
+.content {
+  width: auto;
+}
+
+@media (max-width: 768px) {
+  .content-left-sidebar {
+    flex-direction: column-reverse;
+  }
+}
+
+.inner-body {
+  padding: 4rem 2rem;
+}
