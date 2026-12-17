@@ -13,7 +13,6 @@
         </ul>
       </nav>
     </div>
-    <div class="banner"></div>
   </header>
 </template>
 
@@ -48,7 +47,7 @@ ul a:hover {
 .router-link-active {
   color: var(--color-ink);
   text-decoration: underline;
-  text-decoration-color: orange;
+  text-decoration-color: var(--color-accent);
   text-underline-offset: 8px;
   text-decoration-thickness: 2px;
 }
