@@ -1,12 +1,13 @@
 <script setup>
 import Record from '@/components/Record.vue'
 import AddRecord from '@/components/AddRecord.vue'
-import { ref, onMounted } from 'vue'
+import Toast from '@/components/Toast.vue'
+import { ref, onMounted, provide } from 'vue'
 
 // Reaktiv array för album
 const albums = ref([])
 
-// Reaktiv knapp för meddelanden
+// Toast
 const message = ref('')
 let timer
 
@@ -15,6 +16,8 @@ const showMessage = (text) => {
   clearTimeout(timer)
   timer = setTimeout(() => (message.value = ''), 4000)
 }
+
+provide('showMessage', showMessage)
 
 // Hämta album vid sidladdning
 onMounted(() => {
@@ -65,13 +68,11 @@ const deleteRecord = async (id) => {
         />
       </main>
       <aside class="sidebar border">
-        <AddRecord />
+        <AddRecord @refreshAlbums="getAlbums" />
       </aside>
     </div>
 
-    <div class="toast-wrapper" role="status">
-      <p v-if="message" class="toast">{{ message }}</p>
-    </div>
+    <Toast :message="message" />
   </div>
 </template>
 
@@ -84,21 +85,5 @@ const deleteRecord = async (id) => {
 
 .border {
   border: 1px solid var(--color-muted);
-}
-
-.toast-wrapper {
-  position: fixed;
-  bottom: 1.5rem;
-  left: 50%;
-  transform: translateX(-50%);
-  z-index: 100;
-}
-
-.toast {
-  margin: 0;
-  padding: 1rem 1.5rem;
-  background-color: var(--color-accent);
-  color: #fff;
-  font-family: 'DM Sans', sans-serif;
 }
 </style>
