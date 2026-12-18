@@ -6,9 +6,7 @@ import Header from './components/Header.vue'
 
 <template>
   <Header />
-  <main>
-    <RouterView />
-  </main>
+  <RouterView />
 </template>
 
 <style scoped></style>
