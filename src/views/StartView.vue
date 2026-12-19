@@ -1,6 +1,4 @@
-<script setup lang="ts">
-import router from '@/router'
-</script>
+<script setup></script>
 
 <template>
   <div class="container">
@@ -15,14 +13,21 @@ import router from '@/router'
         <span class="label-muted">Om samlingen</span>
       </aside>
       <main class="content">
-        <h2>Vinyler – charmen med det analoga</h2>
+        <h2>Vinyl i en digital vardag</h2>
         <p>
-          Även om jag har ett stort intresse för det digitala och hur livet kan göras enklare med
-          digitala lösningar så finns det en charm i det analoga. Det finns något tilltalande med
-          att fysiskt kunna bläddra bland sina favoritartister och hitta skivan som passar den
-          sinnesstämning man befinner sig i för stunden. Det är nästan ceremoniellt att välja den
-          perfekta skivan, placera den i skivspelaren och höra knastret när skivan börjar rulla i
-          gång.
+          Jag är intresserad av det digitala och av hur bra lösningar kan göra vardagen enklare. Men
+          när det gäller musik tycker jag om att det får vara lite omständligt.
+        </p>
+
+        <p>
+          Med en skivsamling behöver jag välja. Jag bläddrar bland favoritartisterna, drar ut några
+          omslag och ställer tillbaka dem igen, tills jag hittar något som passar humöret. Sedan
+          lägger jag på skivan, sänker nålen och hör knastret innan första låten börjar.
+        </p>
+        <p>
+          Efter halva albumet är det dags att resa sig och vända på skivan. Det gör att jag lyssnar
+          på ett annat sätt än när musiken bara rullar på i bakgrunden. Jag hör hela album, i den
+          ordning låtarna var tänkta, och upptäcker ibland spår som jag annars hade hoppat över.
         </p>
         <router-link to="records" class="link">Min samling →</router-link>
       </main>
