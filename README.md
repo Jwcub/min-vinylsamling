@@ -1,44 +1,9 @@
-# FirstVueProject
+# Min vinylsamling
 
-This template should help get you started developing with Vue 3 in Vite.
+Detta projekt är skapad i kursen Fullstack-utveckling med ramverk vid Mittuniversitetet. Syftet med projektet är att lära sig att använda frontend-ramverket Vue.
 
-## Recommended IDE Setup
+Jag har skapat en liten SPA för min vinylsamling. Applikationen konsumerar en tidigare skapad webbtjänst, vilket gör att den kan hämta och lagra album i en databas.
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+Applikationen använder inbygda funktioner såsom Router, Routerlink, Props och Emits.
 
-## Recommended Browser Setup
-
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
-npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
-npm run dev
-```
-
-### Compile and Minify for Production
-
-```sh
-npm run build
-```
-
-### Lint with [ESLint](https://eslint.org/)
-
-```sh
-npm run lint
-```
+Applikationen finns tillgänglig vid:

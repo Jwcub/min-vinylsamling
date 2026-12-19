@@ -30,7 +30,7 @@ header {
 
 ul {
   display: flex;
-  gap: 1.5em;
+  gap: 1.25em;
   list-style-type: none;
   font-family: 'DM Sans';
 }
@@ -57,20 +57,5 @@ ul a:hover {
   font-size: 1.75rem;
   color: var(--color-ink);
   text-decoration: none;
-}
-
-h1 {
-  font-family: 'Instrument Serif';
-  font-size: 2.5rem;
-  color: var(--color-ink);
-}
-
-.banner {
-  width: 100%;
-  height: 35vh;
-  max-height: 17.5rem;
-  background-image: url('banner.jpg');
-  background-size: cover;
-  background-position: center center;
 }
 </style>
