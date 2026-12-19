@@ -7,3 +7,4 @@ Jag har skapat en liten SPA för min vinylsamling. Applikationen konsumerar en t
 Applikationen använder inbygda funktioner såsom Router, Routerlink, Props och Emits.
 
 Applikationen finns tillgänglig vid:
+https://minvinylsamling.netlify.app/
