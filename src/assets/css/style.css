@@ -46,7 +46,7 @@ h2 {
   flex-direction: column;
   justify-content: center;
   height: 350px;
-  background-image: url(background.jpg);
+  background-image: url('@/assets/img/background.jpg');
   background-position: center center;
   background-size: cover;
   padding: 2rem;

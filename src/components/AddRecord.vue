@@ -192,7 +192,6 @@ label {
   font-family: 'IBM PLEX MONO';
   font-size: 0.75rem;
   text-transform: uppercase;
-  letter-spacing: 8;
   color: var(--color-muted);
   margin-top: 10px;
 }
@@ -226,7 +225,6 @@ legend {
   padding: 0;
   font-family: 'IBM PLEX MONO';
   font-size: 0.75rem;
-  letter-spacing: 8;
   text-transform: uppercase;
   color: var(--color-muted);
 }
