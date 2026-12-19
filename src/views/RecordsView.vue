@@ -55,7 +55,7 @@ const deleteRecord = async (id) => {
 
 <template>
   <div class="container">
-    <div class="banner">
+    <div class="title-area">
       <h1>Samlingen</h1>
     </div>
     <div class="layout sidebar-right">

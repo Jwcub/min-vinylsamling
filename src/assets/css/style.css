@@ -35,8 +35,31 @@ h2 {
   padding: 0 2rem;
 }
 
+.title-area {
+  display: flex;
+  height: 200px;
+  align-items: center;
+}
+
+.banner {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 350px;
+  background-image: url(background.jpg);
+  background-position: center center;
+  background-size: cover;
+  padding: 2rem;
+}
+
+.banner :is(h1, p) {
+  color: var(--color-paper);
+  margin: 0;
+  padding: 0;
+}
+
 .layout {
-  --sidebar: max(30%, 350px);
+  --sidebar: max(30%, 325px);
   display: grid;
   grid-template-columns: var(--sidebar) minmax(0, 1fr);
   grid-template-areas: 'sidebar content';
@@ -58,10 +81,6 @@ h2 {
       'sidebar'
       'content';
   }
-}
-
-.banner {
-  background-color: pink;
 }
 
 .sidebar {

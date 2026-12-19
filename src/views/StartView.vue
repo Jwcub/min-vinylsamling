@@ -9,12 +9,12 @@ import router from '@/router'
       <p>Välj en platta med omsorg och låt den spela.</p>
     </div>
 
-    <div class="content-wrapper">
-      <div class="left-sidebar">
+    <div class="layout">
+      <aside class="sidebar">
         <span class="label">Ett fritidsintresse</span>
         <span class="label-muted">Om samlingen</span>
-      </div>
-      <div class="content">
+      </aside>
+      <main class="content">
         <h2>Vinyler – charmen med det analoga</h2>
         <p>
           Även om jag har ett stort intresse för det digitala och hur livet kan göras enklare med
@@ -25,7 +25,7 @@ import router from '@/router'
           gång.
         </p>
         <router-link to="records" class="link">Min samling →</router-link>
-      </div>
+      </main>
     </div>
   </div>
 </template>
